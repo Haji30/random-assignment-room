@@ -1,0 +1,314 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f3fa;
+  color: #29233a;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: none;
+  border-radius: 9px;
+  padding: 12px 17px;
+  background: #7048c8;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #5935a9;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd6ea;
+  border-radius: 9px;
+  background: white;
+  color: #29233a;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #7048c8;
+}
+
+.page {
+  width: min(1100px, 94%);
+  margin: auto;
+  padding: 35px 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.logo {
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  color: #7048c8;
+}
+
+.muted {
+  color: #898398;
+  font-size: 14px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #ebe7f2;
+  border-radius: 15px;
+  padding: 23px;
+  box-shadow: 0 5px 20px rgba(40, 25, 70, 0.04);
+}
+
+.panel h2 {
+  font-size: 19px;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.room-item {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  margin-bottom: 9px;
+  padding: 6px;
+  border-radius: 9px;
+  background: #f8f6fb;
+}
+
+.room-item.active {
+  background: #eee8fb;
+}
+
+.room-select {
+  flex: 1;
+  text-align: left;
+  background: transparent;
+  color: #35294d;
+  overflow-wrap: anywhere;
+}
+
+.room-select:hover {
+  background: transparent;
+  color: #7048c8;
+}
+
+.delete-button {
+  background: #f7eaea;
+  color: #b64b4b;
+  padding: 8px 10px;
+  font-size: 12px;
+}
+
+.delete-button:hover {
+  background: #f1dada;
+}
+
+.room-editor label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.room-editor input {
+  margin-bottom: 13px;
+}
+
+.secondary-button {
+  background: #eee8fb;
+  color: #7048c8;
+  margin-top: 4px;
+}
+
+.secondary-button:hover {
+  background: #e2d9f7;
+}
+
+.divider {
+  height: 1px;
+  background: #eeeaf3;
+  margin: 25px 0;
+}
+
+.add-choice {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.add-choice input {
+  margin: 0;
+}
+
+.choice-item,
+.guest-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 9px;
+  border: 1px solid #eeeaf3;
+  border-radius: 9px;
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.stats div {
+  flex: 1;
+  padding: 15px;
+  background: #f7f4fc;
+  border-radius: 10px;
+}
+
+.stats strong,
+.stats span {
+  display: block;
+}
+
+.stats strong {
+  font-size: 22px;
+  color: #7048c8;
+}
+
+.stats span {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #898398;
+}
+
+.guest-item p {
+  margin: 6px 0 0;
+  color: #7048c8;
+  font-size: 14px;
+}
+
+.guest-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.guest-actions select {
+  min-width: 130px;
+  max-width: 170px;
+}
+
+.message {
+  color: #7048c8;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 50px 10px;
+}
+
+.guest-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.guest-panel {
+  width: min(450px, 100%);
+  text-align: center;
+}
+
+.guest-panel h1 {
+  font-size: 27px;
+  margin: 22px 0 8px;
+}
+
+.guest-panel input {
+  margin: 20px 0 12px;
+}
+
+.guest-panel button {
+  width: 100%;
+}
+
+.result {
+  margin-top: 22px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f2edfc;
+}
+
+.result h2 {
+  color: #7048c8;
+  font-size: 25px;
+  margin: 10px 0 0;
+}
+
+.small-note {
+  color: #9992a5;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+  .page {
+    padding: 20px 0;
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    align-items: flex-start;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .guest-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .guest-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .guest-actions select {
+    flex: 1;
+    max-width: none;
+  }
+}
